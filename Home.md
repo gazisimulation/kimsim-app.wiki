@@ -1,0 +1,1 @@
+Lütfen README'yi okuyun, şimdilik bir wiki'ye gerek yok. Web sitesi zaten simülasyonlar için kılavuzlar içeriyor.
